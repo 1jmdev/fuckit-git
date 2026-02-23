@@ -2,5 +2,12 @@
 name = "fuckit"
 version = "0.1.0"
 edition = "2024"
+description = "A dead-simple git stage-commit-push tool"
+license = "MIT"
+
+[[bin]]
+name = "fuckit"
+path = "src/main.rs"
 
 [dependencies]
+crossterm = "0.29"
